@@ -15,8 +15,8 @@ application:
         - src: file:///lzcapp/pkg/content/lazycat-injects/lzc-file-chooser-inject.js
 services:
   meowmail:
-    # upstream: docker.io/czyt/meowmail:v0.8.2
-    image: registry.lazycat.cloud/czyt/czyt/meowmail:63344f04fa3f06c6
+    # upstream: docker.io/czyt/meowmail:v0.8.3
+    image: registry.lazycat.cloud/czyt/czyt/meowmail:d0143bc564997f3f
     environment:
       - MEOWMAIL_AUTH_MODE=oidc
       - MEOWMAIL_OIDC_FIRST_USER_ADMIN=true
